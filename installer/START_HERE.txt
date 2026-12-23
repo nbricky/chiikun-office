@@ -1,0 +1,33 @@
+CHiiKUN Office V1.0 RC1 — Mac 本机构建安装镜像
+Ningbo CHiiKUN Information Technology Co., Ltd.
+
+重要：这个镜像包含 Swift 原生源码及安装构建脚本，不是已经公证的成品 APP。
+当前生成环境为 Linux，没有 Apple SDK，不能代替你的 Mac 完成原生编译。
+请勿关闭 Gatekeeper 或移除隔离属性。
+
+使用源码构建镜像或源码 ZIP：
+1. 双击这个 DMG。如果系统无法挂载，可使用配套 ZIP，解压到下载目录。
+2. 打开“终端”，执行（镜像挂载路径如有不同，输入 bash 加一个空格，拖入 Install.command）：
+   bash "/Volumes/CHIIKUN_OFFICE_100RC1/Install.command"
+3. 如果提示缺少 Apple 开发工具：执行 xcode-select --install，按官方提示安装完成后重试。
+   若使用 ZIP，输入 bash 加空格，拖入解压后的 Install.command，然后回车。
+4. 脚本检查源码哈希，编译当前机器架构（M4 自动为 arm64），签名、验证代码，创建并挂载校验成品 DMG。
+5. 成品保存在 ~/Downloads/CHiiKUN_Office_V1.0_RC1_macOS_arm64.dmg。
+   成品镜像将自动打开，把 CHiiKUN Office 拖到 Applications 即可。
+   同名文件不会覆盖，会生成带时间戳的文件。
+6. 如构建失败，可在下载目录查看 CHiiKUN_Office_V1.0_RC1_build_*.log。报告故障前请移除用户名、文件路径和签名身份。
+7. 如果暂时不方便安装开发工具，直接打开 CHiiKUN_Office_V1.0_RC1.html，使用浏览器测试。
+
+正式发布（可选，不是本次自动执行）：在已安装 Developer ID Application 证书、且
+已配置 notarytool 钥匙串 profile 的 Mac 上，设置 CHIIKUN_SIGN_IDENTITY 和
+CHIIKUN_NOTARY_PROFILE 环境变量，然后：
+   bash Install.command --release
+发布流程包含 hardened runtime、APP 公证、staple、DMG 签名、公证及验证。
+需要你自己的苹果开发者身份与授权。不会借用其他签名，也不会伪造公证。
+
+更新内容：
+- 默认保存 DOCX 和 XLSX；第一次选择路径，后续同一会话直接写入。
+- 保留既有文档、表格、PDF 阅读、右键排版、设置等功能；本地恢复双代、模板、表格规则、相应公式。
+- 原生窗口、PDFKit、Finder 文件关联等来自此前 Swift 源码；改进多文件队列、启动加载失败提示、Finder 定位。
+- 旧 .doc 和 .xls 二进制文件仍未支持，不注册；XLSX 仍有 A1:IV20000 范围和高级公式兼容限制。
+- 目前仅 Linux 静态及模型回归检查；真正的 macOS 编译、运行、公证需要在 Mac 完成。

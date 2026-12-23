@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>CHiiKUNOffice</string>
+<key>CFBundleIdentifier</key><string>com.chiikun.office</string>
+<key>CFBundleName</key><string>CHiiKUN Office</string>
+<key>CFBundleDisplayName</key><string>CHiiKUN Office</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>10001</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Office.icns</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>CFBundleDocumentTypes</key><array>
+<dict><key>CFBundleTypeName</key><string>Word DOCX</string><key>CFBundleTypeExtensions</key><array><string>docx</string></array><key>LSItemContentTypes</key><array><string>org.openxmlformats.wordprocessingml.document</string></array><key>CFBundleTypeRole</key><string>Editor</string><key>LSHandlerRank</key><string>Alternate</string></dict>
+<dict><key>CFBundleTypeName</key><string>Excel XLSX</string><key>CFBundleTypeExtensions</key><array><string>xlsx</string></array><key>LSItemContentTypes</key><array><string>org.openxmlformats.spreadsheetml.sheet</string></array><key>CFBundleTypeRole</key><string>Editor</string><key>LSHandlerRank</key><string>Alternate</string></dict>
+<dict><key>CFBundleTypeName</key><string>PDF Document</string><key>CFBundleTypeExtensions</key><array><string>pdf</string></array><key>LSItemContentTypes</key><array><string>com.adobe.pdf</string></array><key>CFBundleTypeRole</key><string>Viewer</string><key>LSHandlerRank</key><string>Alternate</string></dict>
+<dict><key>CFBundleTypeName</key><string>CHiiKUN Document</string><key>CFBundleTypeExtensions</key><array><string>ckdoc</string></array><key>LSItemContentTypes</key><array><string>com.chiikun.office.ckdoc</string></array><key>CFBundleTypeRole</key><string>Editor</string><key>LSHandlerRank</key><string>Owner</string></dict>
+<dict><key>CFBundleTypeName</key><string>CHiiKUN Workbook</string><key>CFBundleTypeExtensions</key><array><string>cksheet</string></array><key>LSItemContentTypes</key><array><string>com.chiikun.office.cksheet</string></array><key>CFBundleTypeRole</key><string>Editor</string><key>LSHandlerRank</key><string>Owner</string></dict>
+</array>
+<key>UTExportedTypeDeclarations</key><array>
+<dict><key>UTTypeIdentifier</key><string>com.chiikun.office.ckdoc</string><key>UTTypeDescription</key><string>CHiiKUN Document</string><key>UTTypeConformsTo</key><array><string>public.data</string></array><key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>ckdoc</string></array></dict></dict>
+<dict><key>UTTypeIdentifier</key><string>com.chiikun.office.cksheet</string><key>UTTypeDescription</key><string>CHiiKUN Workbook</string><key>UTTypeConformsTo</key><array><string>public.data</string></array><key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>cksheet</string></array></dict></dict>
+</array>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>Ningbo CHiiKUN Information Technology Co., Ltd.</string>
+</dict></plist>

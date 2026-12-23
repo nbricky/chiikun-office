@@ -1,0 +1,8 @@
+.template-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:8px;margin:10px 0 16px}.template-tiles .btn{justify-content:center;min-height:42px}
+.office-dark{--ink:#dae3ef;--muted:#a4b0c2;--line:#354154;--surface:#202a39;--accent:#91b5ff;--soft:#31496c;--sidebar:#121a28}
+.office-dark .top,.office-dark .toolbar,.office-dark .status,.office-dark .formula-row,.office-dark .tabs,.office-dark .home-card,.office-dark .modal,.office-dark .file-tab,.office-dark .office-context,.office-dark .outline,.office-dark .ruler,.office-dark .home-recent button,.office-dark .workspace-recent>div{background:#273346;color:#dae3ef;border-color:#3c4b63}
+.office-dark .file-tabs{background:#182131}.office-dark .file-tab.active,.office-dark .nav.active{background:#3a5276;color:#fff}
+.office-dark .tool,.office-dark .btn,.office-dark select,.office-dark input{color:inherit}.office-dark select,.office-dark input{background:#1f2938;border-color:#4c5b70}.office-dark .btn.primary{background:#315ac9;color:#fff}
+.office-dark .paper,.office-dark .print-page{background:#fff;color:#202d40}.office-dark .doc-scroll{background:#141c29}.office-dark .sheet-scroll{background:#e9edf3;color:#202d40}.office-dark .sheet-scroll input{background:#fff;color:#202d40}
+.sheet.freeze-hint .frozen-cell{box-shadow:inset -2px 0 #90a4ba}.sheet.freeze-hint .frozen-row{box-shadow:inset 0 -2px #90a4ba}
+.file-actions{flex-wrap:wrap;justify-content:flex-end}.toolbar{overflow-x:auto;scrollbar-width:thin}.toolbar .group{flex-shrink:0}

@@ -1,0 +1,25 @@
+{
+  "name": "chiikun-office",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "description": "CHiiKUN Office offline desktop release candidate",
+  "author": "Ningbo CHiiKUN Information Technology Co., Ltd.",
+  "main": "main.cjs",
+  "scripts": {"start": "electron .", "dist:win": "electron-builder --win nsis --x64", "dist:mac": "electron-builder --mac dmg --arm64", "test":"node test_storage.cjs"},
+  "build": {
+    "appId": "com.chiikun.office",
+    "productName": "CHiiKUN Office",
+    "files": ["main.cjs","preload.cjs","storage.cjs","office.html","package.json"],
+    "directories": {"output":"dist"},
+    "win": {"target":"nsis"},
+    "mac": {"target":"dmg","category":"public.app-category.productivity","hardenedRuntime":true},
+    "nsis": {"oneClick":false,"allowToChangeInstallationDirectory":true,"perMachine":false,"runAfterFinish":true,"createDesktopShortcut":true},
+    "fileAssociations": [
+      {"ext":"docx","name":"Word document","role":"Editor"},
+      {"ext":"xlsx","name":"Excel workbook","role":"Editor"},
+      {"ext":"ckdoc","name":"CHiiKUN document","role":"Editor"},
+      {"ext":"cksheet","name":"CHiiKUN workbook","role":"Editor"},
+      {"ext":"pdf","name":"PDF document","role":"Viewer"}
+    ]
+  }
+}
