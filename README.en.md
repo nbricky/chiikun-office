@@ -26,4 +26,4 @@ The [generator](patches/) builds the editor from the [0.7.2 baselines](src/). Th
 
 ## License
 
-The source is public. An open-source license is pending confirmation by the rights holder.
+CHiiKUN Office is open source under the [MIT License](LICENSE). Official builds are free forever, with occasional updates.
