@@ -1,5 +1,11 @@
 # 本地数据与隐私 · Privacy
 
+RC2 采用本地文件读写，无需账号。设置和自动恢复内容位于 `%LOCALAPPDATA%\CHiiKUN\OfficeNative`，其中可能包含之前打开的文档内容。删除解压目录后这些内容仍可能保留。仅在备份并核对文档后清理。Windows 打印服务和同步文件夹受操作系统及用户配置影响。断网运行和系统级网络行为待实测。
+
+RC2 stores preferences and recovery drafts under `%LOCALAPPDATA%\CHiiKUN\OfficeNative`. Removing the portable directory can leave document contents on this PC. Back up your files before clearing recovery data.
+
+## RC1
+
 浏览器编辑器无需账号即可使用。打开文件时，内容会进入当前工作区。保存到磁盘和保存工作区恢复数据是两个独立操作。
 
 - 浏览器可能在当前用户配置中保留工作区和偏好设置。原生宿主和桌面宿主有各自的数据目录。关闭窗口后，恢复内容仍可能保留。

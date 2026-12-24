@@ -1,0 +1,8 @@
+bin/
+obj/
+artifacts/
+verification/native-results/
+.vs/
+*.user
+*.pfx
+*.p12

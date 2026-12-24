@@ -1,0 +1,29 @@
+CHiiKUN Office 1.0 RC2 | Windows x64 | 简体中文 / English
+Copyright (c) 2026 Ningbo CHiiKUN Information Technology Co., Ltd.
+
+简体中文
+
+本次为免安装的 Windows 原生测试版。目标系统为 Windows 10（版本 2004，内部版本 19041）或更新的 Windows 10/11 x64。ZIP 内含 .NET 桌面运行环境，无需安装浏览器或 Microsoft Office。核心读写已通过样本测试，Windows 界面、PDF、打印和断网运行仍待实机验证。程序未签名，若系统拦截，请停止运行并保留系统安全设置。
+
+1. 解压整个 ZIP 到新文件夹。先读 LICENSE.txt 和 notices 中的组件许可。仅在接受适用条款后运行 CHiiKUN.Office.exe。标题栏应显示 Native 1.0 RC2。原有 RC1 快捷方式仍指向旧版。
+2. 按 Ctrl+O，选 samples 文件夹中的 doc-01.doc 或 sheet-01.xls。DOC 正文含 CHIIKUN-DOC-01。XLS 的 A1 为 CHIIKUN-XLSX-01，C2 应为 3。
+3. 编辑后按 Ctrl+S，选择新位置保存 DOCX 或 XLSX，再重新打开核对。后续保存会写回该位置。按 Ctrl+Shift+S 另存为新副本。
+4. 仅用可信文件的副本测试。旧版 DOC 主要读取正文，XLS 读取基本单元格及部分简单公式，部分公式用缓存值。格式、图片、图表、宏等可能丢失。加密文档不在支持范围内。
+5. 设置中可以切换中英文。旧 RC1 恢复文件请先在旧版导出为 DOCX/XLSX。退出后可删除解压目录。本机设置和恢复数据可能保留在 %LOCALAPPDATA%\CHiiKUN\OfficeNative，恢复数据不能替代独立备份。
+
+English
+
+This portable preview targets Windows 10 build 19041 or later and Windows 11 on x64. The .NET desktop runtime is included. No browser or Microsoft Office installation is required. Core file tests passed. Windows UI, PDF, printing and offline operation still need testing on Windows. The executable is unsigned. If Windows blocks it, stop and leave system protections in place.
+
+1. Extract the entire archive to a new folder. Read LICENSE.txt and the component terms under notices. Use CHiiKUN.Office.exe only if you agree to the applicable terms. Look for Native 1.0 RC2 in the title. Existing RC1 shortcuts still open RC1.
+2. Press Ctrl+O and choose samples/doc-01.doc or samples/sheet-01.xls. Look for CHIIKUN-DOC-01 in the text, CHIIKUN-XLSX-01 in cell A1 and 3 in C2.
+3. Edit and press Ctrl+S to choose a new DOCX or XLSX file. Reopen it to check your changes. Later saves update the chosen file. Ctrl+Shift+S saves a separate copy.
+4. Use copies of trusted files. DOC import focuses on body text. XLS imports basic cells and some simple formulas. Other formulas can use cached values. Formatting, images, charts and macros may be lost. Encrypted files are outside the supported scope.
+5. Change language in Settings. Export RC1 recovery files to DOCX or XLSX in the old version first. Close the app before removing the extracted folder. Local settings and recovery drafts may remain under %LOCALAPPDATA%\CHiiKUN\OfficeNative. Keep independent backups.
+
+CHiiKUN source (MIT)  https://github.com/nbricky/chiikun-office
+Component notices    https://github.com/nbricky/chiikun-office/blob/main/THIRD_PARTY.md
+Microsoft Windows SDK components are subject to the included Microsoft terms and are for use with this Windows application.
+Microsoft Windows SDK 组件适用附带的微软许可条款，仅随本 Windows 应用使用。
+https://aka.ms/WinSDKLicenseURL
+https://learn.microsoft.com/en-us/legal/windows-sdk/redist

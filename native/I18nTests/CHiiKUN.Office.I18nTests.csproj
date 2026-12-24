@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/CHiiKUN.Office.Core.csproj"/>
+    <Compile Include="../App/AppSettings.cs" Link="Linked/AppSettings.cs"/>
+    <Compile Include="../App/Localization.cs" Link="Linked/Localization.cs"/>
+    <Compile Include="../App/TemplatesCatalog.cs" Link="Linked/TemplatesCatalog.cs"/>
+    <EmbeddedResource WithCulture="false" Include="../App/Resources/strings.zh-CN.json" LogicalName="CHiiKUN.Office.Resources.strings.zh-CN.json"/>
+    <EmbeddedResource WithCulture="false" Include="../App/Resources/strings.en.json" LogicalName="CHiiKUN.Office.Resources.strings.en.json"/>
+  </ItemGroup>
+</Project>

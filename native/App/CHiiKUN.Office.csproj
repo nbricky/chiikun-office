@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows10.0.19041.0</TargetFramework><UseWPF>true</UseWPF><EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><LangVersion>12</LangVersion>
+    <AssemblyName>CHiiKUN.Office</AssemblyName><RootNamespace>CHiiKUN.Office</RootNamespace>
+    <Version>1.0.0-rc.2</Version><Company>Ningbo CHiiKUN Information Technology Co., Ltd.</Company>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>true</SelfContained><PublishSingleFile>true</PublishSingleFile><IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract><PublishTrimmed>false</PublishTrimmed><DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO"/>
+    <ProjectReference Include="../Core/CHiiKUN.Office.Core.csproj"/>
+    <EmbeddedResource WithCulture="false" Include="Resources/strings.zh-CN.json" LogicalName="CHiiKUN.Office.Resources.strings.zh-CN.json"/>
+    <EmbeddedResource WithCulture="false" Include="Resources/strings.en.json" LogicalName="CHiiKUN.Office.Resources.strings.en.json"/>
+  </ItemGroup>
+</Project>

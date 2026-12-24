@@ -3,3 +3,5 @@
 *.icns binary
 *.xlsx binary
 *.docx binary
+*.doc binary
+*.xls binary
