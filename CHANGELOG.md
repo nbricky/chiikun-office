@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-24 · Windows 轻量版恢复为主下载
+
+- 官网恢复 1.0 RC1 安装 EXE。安装后由 CHiiKUNOffice.exe 在本机启动内置 HTML，编辑器和安装包保持原版字节。
+- The Windows RC1 installer is the primary download again. It opens the embedded editor locally using Edge or Chrome. The separate native preview remains available for existing users.
+
 ## 1.0.0-rc.2 · Windows x64 portable preview
 
 - Native WPF desktop application with a self-contained .NET 10 runtime and English and Simplified Chinese settings.

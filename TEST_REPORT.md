@@ -1,29 +1,15 @@
-# Windows RC2 便携测试版 · 2026-12-24
+# Windows 轻量版 · 1.0.0-rc.1
 
-本次验证使用 macOS arm64 和 .NET SDK 10.0.405。运行了 .NET 核心与语言测试，并交叉编译 Windows x64 程序。复现步骤见 [native](native/README.md)。
+2026-12-24 核对 283,648 字节 Windows x64 安装程序。内嵌 HTML 与 `src/office.html`、`windows/office.html` 逐字节相同。在 macOS 隔离 WebKit 中使用这份 HTML 打开、修改、导出合成 DOCX 和 XLSX，检查表格 C2 结果为 3，导出 ZIP 完整且 XML 含修改内容。WebKit 使用测试接口传入文件，尚未验证 Windows 的安装界面、快捷方式、文件选择器和打印。
 
-| 检查项目 | 结果 |
-| --- | --- |
-| 文档与表格核心 | 267 条断言通过。覆盖 30 DOCX、30 XLSX、10 DOC、10 XLS、冲突检测和重复保存 |
-| 旧件转换 | 20 份样本经编辑、另存、重开、再次保存。原件摘要不变，另核对输出的文本、单元格、公式与缓存值 |
-| 语言资源 | 339 对中英文键，1,820 条 C# 断言通过。单文件中包含两套资源 |
-| 程序 | 自包含的 Windows x64 GUI EXE，386 个内部条目。已比对应用和核心程序集、发布依赖与 SDK 组件 |
-| 便携 ZIP | 包含可执行文件、两个合成样本、说明和许可，9 项 CRC 与内容校验通过 |
-
-**仍需 Windows 验证**　启动、界面操作、字体输入、实际文件对话框、切换语言、恢复、PDF、打印、断网和使用 Word、Excel 复核。未签名。NSIS 安装、升级和卸载仍待测试。本版不包含安装器。
-
-**Scope**　Core and localization tests ran on macOS. The Windows build was cross-compiled. The unsigned preview still needs real Windows startup, UI, recovery, printing, PDF, offline and interoperability tests. Installer testing is separate.
-
-## SHA-256
+The embedded HTML passed a local WebKit import, edit and export check with synthetic DOCX and XLSX files. Windows installation, browser integration and printing still require Windows testing. The installer is unsigned.
 
 ```text
-1f4b05822f7b116aa52bfa1b51e3cce0d5268f437c132abfe1951509c4a80daa  CHiiKUN-Office-1.0-RC2-Windows-x64.zip
-2d0455da009baa94d0d6ad322c7c0dd554e9aa365334f25c45bc192a714d69f3  CHiiKUN.Office.exe
+114dcf7ec734d9b66ac6fe3500aef760ae14dc604bdd9ba14cb3cb818444cab7  CHiiKUN-Office-1.0-RC1-Windows-x64.exe
+42ff942e1684491cd8b30dbb5db1f2ef3ff8b48e9a9d6af97c125502ddee5029  office.html
 ```
 
----
-
-# 1.0.0-rc.1 验收记录
+## 1.0.0-rc.1 验收记录
 
 本页整理自 2026-12-23 随 RC1 提供的测试报告与日志。原测试使用 Linux x86_64。下表列出原报告中通过的项目及其适用范围。[复现步骤及版本](BUILD.md)
 
@@ -46,3 +32,28 @@
 - 独立桌面宿主的打包与离线运行，网络行为检查，Windows 签名、macOS Developer ID 签名与公证。
 
 本仓库提供[测试代码](regression/tests/)、[存储测试](desktop/test_storage.cjs)和[合成样本](tests/golden/)。本地运行日志和历史二进制产物不随源码提供。
+
+---
+
+## Windows RC2 便携测试版 · 2026-12-24
+
+本次验证使用 macOS arm64 和 .NET SDK 10.0.405。运行了 .NET 核心与语言测试，并交叉编译 Windows x64 程序。复现步骤见 [native](native/README.md)。
+
+| 检查项目 | 结果 |
+| --- | --- |
+| 文档与表格核心 | 267 条断言通过。覆盖 30 DOCX、30 XLSX、10 DOC、10 XLS、冲突检测和重复保存 |
+| 旧件转换 | 20 份样本经编辑、另存、重开、再次保存。原件摘要不变，另核对输出的文本、单元格、公式与缓存值 |
+| 语言资源 | 339 对中英文键，1,820 条 C# 断言通过。单文件中包含两套资源 |
+| 程序 | 自包含的 Windows x64 GUI EXE，386 个内部条目。已比对应用和核心程序集、发布依赖与 SDK 组件 |
+| 便携 ZIP | 包含可执行文件、两个合成样本、说明和许可，9 项 CRC 与内容校验通过 |
+
+**仍需 Windows 验证**　启动、界面操作、字体输入、实际文件对话框、切换语言、恢复、PDF、打印、断网和使用 Word、Excel 复核。未签名。NSIS 安装、升级和卸载仍待测试。本版不包含安装器。
+
+**Scope**　Core and localization tests ran on macOS. The Windows build was cross-compiled. The unsigned preview still needs real Windows startup, UI, recovery, printing, PDF, offline and interoperability tests. Installer testing is separate.
+
+## SHA-256
+
+```text
+1f4b05822f7b116aa52bfa1b51e3cce0d5268f437c132abfe1951509c4a80daa  CHiiKUN-Office-1.0-RC2-Windows-x64.zip
+2d0455da009baa94d0d6ad322c7c0dd554e9aa365334f25c45bc192a714d69f3  CHiiKUN.Office.exe
+```

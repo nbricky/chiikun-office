@@ -1,14 +1,8 @@
 # 构建与测试 · Build and test
 
-## 1.0 RC2 · Windows x64 原生版
+主版本为 Windows EXE 调用本机 HTML。请从下方的编辑器测试和 Windows x64 轻量启动器开始。开发时可直接打开 `src/office.html` 预览。下列命令从仓库根目录运行。建议在独立副本中操作，生成器会重写多个目录中的 HTML。
 
-请从 [native](native/README.md) 开始，内含 .NET 10 测试与单文件构建命令。已编译的便携版在[官网](https://www.chiikun.com/office/#download)。GitHub 的源码压缩包供开发使用。
-
-For the Windows RC2 preview, use the [native build instructions](native/README.md). The following sections document the older RC1 hosts.
-
-## RC1 历史实现
-
-浏览器试用只需打开 `src/office.html`。下列命令从仓库根目录运行。建议在独立副本中操作，生成器会重写多个目录中的 HTML。
+The Windows launcher embeds `windows/office.html`. Verify it matches `src/office.html` before packaging. The [native RC2 project](native/) is a separate preview.
 
 ## 编辑器与文件读写回归
 

@@ -1,6 +1,8 @@
 # Windows x64 · Native RC2
 
-[简体中文使用说明与测试样本](../README.md) · [English guide](../README.en.md) · [便携包说明 / Portable guide](PORTABLE.txt)
+此目录保留原生测试版，设置与草稿和 Windows 轻量版分开。请先用原版本导出 DOCX 或 XLSX。[RC2 历史便携包](https://www.chiikun.com/office/downloads/CHiiKUN-Office-1.0-RC2-Windows-x64.zip) 仅供需要该预览的用户取用。程序未签名，Windows 实机验收仍待完成。请核对[摘要](../TEST_REPORT.md)及[组件许可](../THIRD_PARTY.md)，系统拦截时请停止。
+
+Archived preview. See the [RC2 instructions](PORTABLE.txt), [previous English guide](https://github.com/nbricky/chiikun-office/blob/3943bb451f4323decbda3c71f8c4abf27ed03f79/README.en.md) and [test record](../TEST_REPORT.md). This unsigned preview has separate drafts and still needs Windows validation.
 
 `App` 为 Windows WPF 桌面程序，`Core` 为 .NET 10 文档与表格核心。测试数据均为合成文件。`Installer` 内的 NSIS 模板和 PowerShell 脚本仅供开发验证。此次提供便携 ZIP，不包含安装或卸载程序。
 
